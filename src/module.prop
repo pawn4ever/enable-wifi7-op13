@@ -1,0 +1,6 @@
+id=enable-wifi7-op13
+name=Enable Wi-Fi 7 for OnePlus 13
+version=v1.0
+versionCode=1
+author=pawn4ever
+description=Force Wi-Fi country code to US to enable 802.11be (Wi-Fi 7) on OnePlus 13.
